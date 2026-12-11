@@ -8,5 +8,6 @@
       "/api/*"
     ]
   },
-  "main": "src/worker.js"
+  "main": "src/worker.js",
+  "keep_vars": true
 }
